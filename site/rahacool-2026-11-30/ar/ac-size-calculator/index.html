@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة المكيف: كم طن تحتاج غرفتك؟ بالطن ووحدات BTU · راحة كول</title>
+<meta name="description" content="أدخل طول وعرض الغرفة واعرف حجم المكيف المناسب بالطن ووحدات BTU في قطر. قاعدة سريعة: نحو طن لكل 12 م²، فغرفة 4×5 م تحتاج 2 طن. حاسبة مجانية من راحة كول.">
+<link rel="canonical" href="https://rahacool.com/ar/ac-size-calculator/">
+<link rel="alternate" hreflang="en" href="https://rahacool.com/ac-size-calculator/">
+<link rel="alternate" hreflang="ar" href="https://rahacool.com/ar/ac-size-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://rahacool.com/ac-size-calculator/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#003870">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Raha Cool">
+<meta property="og:title" content="حاسبة المكيف: كم طن تحتاج غرفتك؟ بالطن ووحدات BTU · راحة كول">
+<meta property="og:description" content="أدخل طول وعرض الغرفة واعرف حجم المكيف المناسب بالطن ووحدات BTU في قطر. قاعدة سريعة: نحو طن لكل 12 م²، فغرفة 4×5 م تحتاج 2 طن. حاسبة مجانية من راحة كول.">
+<meta property="og:url" content="https://rahacool.com/ar/ac-size-calculator/">
+<meta property="og:image" content="https://rahacool.com/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_QA">
+<meta property="og:locale:alternate" content="en_QA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Google Analytics (GA4): paste your tag here when ready -->
+
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Almarai:wght@400;700;800&amp;family=El+Messiri:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#0072B1;text-decoration:none}a:hover{text-decoration:underline}
+.rc *{box-sizing:border-box}
+.rc input,.rc select{font:inherit;font-size:16px;color:#1D1D1F;background:#FFFFFF;border:1px solid #D2D2D7;border-radius:12px;padding:12px 14px;width:100%}
+.rc input:focus,.rc select:focus{outline:2px solid #0072B1;outline-offset:1px;border-color:#0072B1}
+.rc button{font:inherit;cursor:pointer}
+.rc .blur{filter:blur(6px);user-select:none}
+.rc details summary{list-style:none;cursor:pointer}
+.rc details summary::-webkit-details-marker{display:none}
+.rc details[open] .plus{transform:rotate(45deg)}
+.rc .mnav{display:none;position:relative}
+.rc .mnav summary{list-style:none;cursor:pointer;padding:8px;display:flex}
+.rc .mnav summary::-webkit-details-marker{display:none}
+.rc .mnav .mpanel{position:absolute;top:44px;min-width:250px;background:#FFFFFF;border:1px solid #E8E8ED;border-radius:16px;box-shadow:0 24px 48px rgba(0,0,0,.14);padding:8px;display:flex;flex-direction:column;z-index:30}
+.rc .mnav .mpanel a:hover{background:#F5F5F7;text-decoration:none}
+@media (max-width:900px){.rc .nl{display:none}.rc .mnav{display:block}}
+@media (max-width:480px){.rc .sv{display:none}}
+
+.rc .ndot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#00A3E8;animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.25;transform:scale(.7)}}
+.rc .fabs{position:fixed;bottom:20px;z-index:50;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.rc .fab-calc{display:inline-flex;align-items:center;gap:10px;background:#0072B1;color:#FFFFFF;padding:14px 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;animation:fabpulse 2.4s ease-out infinite;transition:transform .2s}
+.rc .fab-calc:hover{text-decoration:none;transform:translateY(-2px)}
+@keyframes fabpulse{0%{box-shadow:0 10px 28px rgba(0,114,177,.35),0 0 0 0 rgba(0,163,232,.6)}70%{box-shadow:0 10px 28px rgba(0,114,177,.35),0 0 0 16px rgba(0,163,232,0)}100%{box-shadow:0 10px 28px rgba(0,114,177,.35),0 0 0 0 rgba(0,163,232,0)}}
+.rc .fbadge{background:#FFFFFF;color:#0072B1;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px}
+.rc .fab-wa{width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.2)}
+@media (max-width:900px){.rc a.nl{display:none!important}}
+@media (max-width:480px){.rc .fl{display:none}.rc .fs{display:inline!important}.rc .fab-calc{padding:14px 16px}}
+.rc .mnav .mpanel a{color:#1D1D1F;padding:11px 14px;border-radius:10px;font-size:16px}
+.rc .fcol a{color:#424245;display:block;padding:4px 0}
+.rc .fcol a:hover{color:#1D1D1F}
+.rc[lang="ar"] h1,.rc[lang="ar"] h2{font-family:'El Messiri','Almarai',sans-serif!important;font-weight:700!important}
+</style>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "HVACBusiness", "@id": "https://rahacool.com/#business", "name": "Raha Cool", "alternateName": "راحة كول", "url": "https://rahacool.com/", "logo": "https://rahacool.com/assets/img/raha-logo.png", "image": "https://rahacool.com/assets/img/og-image.png", "telephone": "+97444445556", "email": "sales@rahacool.com", "address": {"@type": "PostalAddress", "streetAddress": "Salwa Road, near Tyseer petrol station", "addressLocality": "Doha", "addressCountry": "QA"}, "areaServed": {"@type": "Country", "name": "Qatar"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "08:30", "closes": "22:00"}], "contactPoint": [{"@type": "ContactPoint", "telephone": "+97466797555", "contactType": "sales", "availableLanguage": ["English", "Arabic"]}], "brand": [{"@type": "Brand", "name": "Mitsubishi Electric"}, {"@type": "Brand", "name": "General"}, {"@type": "Brand", "name": "Toshiba"}, {"@type": "Brand", "name": "Midea"}, {"@type": "Brand", "name": "TCL"}, {"@type": "Brand", "name": "LG"}], "knowsLanguage": ["en", "ar"]}, {"@type": "WebPage", "@id": "https://rahacool.com/ar/ac-size-calculator/#webpage", "url": "https://rahacool.com/ar/ac-size-calculator/", "name": "حاسبة المكيف: كم طن تحتاج غرفتك؟ بالطن ووحدات BTU · راحة كول", "description": "أدخل طول وعرض الغرفة واعرف حجم المكيف المناسب بالطن ووحدات BTU في قطر. قاعدة سريعة: نحو طن لكل 12 م²، فغرفة 4×5 م تحتاج 2 طن. حاسبة مجانية من راحة كول.", "inLanguage": "ar", "isPartOf": {"@id": "https://rahacool.com/#website"}, "about": {"@id": "https://rahacool.com/#business"}, "dateModified": "2026-11-30"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://rahacool.com/ar/"}, {"@type": "ListItem", "position": 2, "name": "حاسبة حجم المكيف", "item": "https://rahacool.com/ar/ac-size-calculator/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "كم طن مكيف أحتاج لغرفة 4 × 4 م؟", "acceptedAnswer": {"@type": "Answer", "text": "مساحة غرفة 4 × 4 م هي 16 م². على أساس طن واحد لكل 12 م² تقريباً، تحتاج حوالي 1.33 طن، فأقرب حجم قياسي هو وحدة 1.5 طن. الغرف المشمسة أو ذات الأسقف العالية أو النوافذ الكبيرة قد تحتاج أكثر، ويؤكد مهندسنا الحجم في زيارة موقع مجانية."}}, {"@type": "Question", "name": "كيف أحوّل الطن إلى BTU؟", "acceptedAnswer": {"@type": "Answer", "text": "طن التبريد الواحد (TR) يساوي 12,000 BTU في الساعة. مكيف 1.5 طن يساوي 18,000 BTU/h ومكيف 2 طن يساوي 24,000 BTU/h."}}, {"@type": "Question", "name": "لماذا تحتاج النتيجة إلى تأكيد المهندس؟", "acceptedAnswer": {"@type": "Answer", "text": "مساحة الأرضية مجرد نقطة بداية. حساب الحمل الحراري الذي يجريه المهندس يأخذ في الاعتبار اتجاه الشمس والزجاج والعزل وعدد الأشخاص والأجهزة، وهذه قد تغيّر الحجم المناسب بشكل ملحوظ في مناخ قطر."}}]}, {"@type": "WebApplication", "name": "حاسبة حجم المكيف بالطن وBTU · راحة كول", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://rahacool.com/ar/ac-size-calculator/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "QAR"}, "provider": {"@id": "https://rahacool.com/#business"}}]}</script>
+</head>
+<body>
+<div id="dc-root"></div><template id="dc-tpl">
+<div class="rc" dir="rtl" lang="ar" style="width: 100%; background: #FFFFFF; color: #1D1D1F; font-family: 'Almarai', Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.7">
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(251,251,253,0.82); backdrop-filter: saturate(1.8) blur(20px); border-bottom: 1px solid rgba(0,0,0,0.06)">
+<nav aria-label="القائمة الرئيسية" style="max-width: 1024px; margin: 0 auto; padding: 0 22px; min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 18px; font-size: 13px; letter-spacing: -0.01em">
+<a aria-label="راحة كول، الرئيسية" href="/ar/" style="display: flex; align-items: center; flex: none; text-decoration: none"><img alt="راحة" src="/assets/img/raha-logo.png" style="display: block; height: 21px; width: auto"/></a>
+<a class="nl" href="/ar/ducted-split-ac-qatar/" style="color: rgba(0,0,0,0.8)">مكيف دكت</a>
+<a class="nl" href="/ar/vrf-systems-qatar/" style="color: rgba(0,0,0,0.8)">أنظمة VRF</a>
+<a class="nl" href="/ar/split-ac-qatar/" style="color: rgba(0,0,0,0.8)">سبليت</a>
+<a class="nl" href="/ar/services/ac-maintenance-amc-qatar/" style="color: rgba(0,0,0,0.8)">الصيانة</a>
+<a class="nl" href="/ar/#brands" style="color: rgba(0,0,0,0.8)">الماركات</a>
+<a class="nl" href="/ar/ac-size-calculator/" style="color: #0072B1; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap"><span class="ndot"></span>حاسبة المكيف</a>
+<a class="nl" href="/ar/contact/" style="color: rgba(0,0,0,0.8)">تواصل معنا</a>
+<a dir="ltr" href="/ac-size-calculator/" hreflang="en" lang="en" style="color: rgba(0,0,0,0.8); font-family: Inter, sans-serif; font-size: 12px">English</a>
+<a class="sv" href="/ar/contact/#quote" style="color: #0072B1; white-space: nowrap">زيارة موقع</a>
+<a aria-label="منتجات ميتسوبيشي إلكتريك" href="/ar/brands/mitsubishi-electric/" style="display: flex; align-items: center; flex: none"><img alt="Mitsubishi Electric" src="/assets/img/mitsubishi-electric-logo.png" style="display: block; height: 21px; width: auto"/></a>
+<details class="mnav"><summary aria-label="القائمة"><svg aria-hidden="true" fill="none" height="22" stroke="#1D1D1F" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="22"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary><div class="mpanel" style="left: 0"><a href="/ar/ac-size-calculator/" style="color: #0072B1; font-weight: 600; display: flex; align-items: center; gap: 8px"><span class="ndot"></span>حاسبة المكيف</a><a href="/ar/brands/mitsubishi-electric/" style="font-weight: 600">ميتسوبيشي إلكتريك</a><a href="/ar/ducted-split-ac-qatar/" style="font-weight: 400">مكيف دكت سبليت</a><a href="/ar/vrf-systems-qatar/" style="font-weight: 400">أنظمة VRF</a><a href="/ar/split-ac-qatar/" style="font-weight: 400">مكيف سبليت</a><a href="/ar/cassette-ac-qatar/" style="font-weight: 400">مكيف كاسيت</a><a href="/ar/services/ac-installation-qatar/" style="font-weight: 400">تركيب المكيفات</a><a href="/ar/services/ac-maintenance-amc-qatar/" style="font-weight: 400">الصيانة وعقود الصيانة</a><a href="/ar/services/ac-repair-qatar/" style="font-weight: 400">تصليح المكيفات</a><a href="/ar/#brands" style="font-weight: 400">الماركات</a><a href="/ar/contact/" style="font-weight: 400">تواصل معنا</a></div></details>
+</nav>
+</header>
+<main style="max-width: 1040px; margin: 0 auto; padding: 0 22px">
+<nav aria-label="مسار التنقل" style="padding-top: 24px; font-size: 13px; color: #6E6E73"><a href="/ar/" style="color: #6E6E73">الرئيسية</a> ‹ <span style="color: #1D1D1F">حاسبة حجم المكيف</span></nav>
+<section style="text-align: center; padding: 40px 0 0">
+<p style="margin: 0; font-size: 19px; font-weight: 600; color: #0085CA">أداة مجانية</p>
+<h1 style="margin: 6px auto 0; max-width: 820px; font-weight: 700; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.3; letter-spacing: 0">حاسبة حجم المكيف: كم طن تحتاج غرفتك؟</h1>
+<p style="max-width: 680px; margin: 14px auto 0; font-size: clamp(17px, 1.5vw, 20px); color: #6E6E73">أدخل طول وعرض كل غرفة بالمتر. نقدّر سعة التبريد بالطن (TR) وبوحدة BTU، ونقترح وحدة ميتسوبيشي إلكتريك المناسبة.</p>
+</section>
+<section aria-label="غرفك" style="margin-top: 40px; background: #F5F5F7; border-radius: 28px; padding: clamp(20px, 3vw, 36px)">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<h2 style="margin: 0; font-size: 24px; font-weight: 700">1. غرفك</h2>
+<p style="margin: 0; font-size: 14px; color: #6E6E73">{{summary}}</p>
+</div>
+<div style="margin-top: 20px; display: flex; flex-direction: column; gap: 12px">
+<template data-as="room" data-for="{{rooms}}" hint-placeholder-count="2">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; background: #FFFFFF; border-radius: 18px; padding: 14px">
+<label style="flex: 2 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #6E6E73">الغرفة
+<select onchange="{{room.setName}}" value="{{room.name}}"><option>غرفة نوم</option><option>صالة</option><option>مجلس</option><option>غرفة طعام</option><option>مطبخ</option><option>مكتب</option><option>محل</option><option>أخرى</option></select></label>
+<label style="flex: 1 1 100px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #6E6E73">الطول (م)<input inputmode="decimal" min="0" onchange="{{room.setL}}" step="0.1" type="number" value="{{room.l}}"/></label>
+<label style="flex: 1 1 100px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #6E6E73">العرض (م)<input inputmode="decimal" min="0" onchange="{{room.setW}}" step="0.1" type="number" value="{{room.w}}"/></label>
+<div style="flex: 1 1 100px; padding-bottom: 12px"><p style="margin: 0; font-size: 13px; color: #6E6E73">المساحة</p><p style="margin: 2px 0 0; font-weight: 600">{{room.areaText}}</p></div>
+<button aria-label="احذف هذه الغرفة" onclick="{{room.remove}}" style="flex: none; width: 44px; height: 44px; border: 1px solid #D2D2D7; background: #FFFFFF; border-radius: 12px; color: #6E6E73; font-size: 20px; line-height: 1" type="button">×</button>
+</div>
+</template>
+</div>
+<button onclick="{{addRoom}}" style="margin-top: 14px; border: 1px dashed #A1A1A6; background: transparent; border-radius: 14px; padding: 12px 18px; color: #0072B1; font-weight: 500" type="button">+ أضف غرفة أخرى</button>
+<h2 style="margin: 32px 0 0; font-size: 24px; font-weight: 700">2. نوع الوحدة</h2>
+<div style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px">
+<template data-as="ty" data-for="{{types}}" hint-placeholder-count="4">
+<button aria-pressed="{{ty.pressed}}" onclick="{{ty.pick}}" style="flex: 1 1 160px; text-align: right; padding: 14px 16px; border-radius: 16px; border: 2px solid {{ty.border}}; background: #FFFFFF; color: #1D1D1F" type="button"><span style="display: block; font-weight: 600">{{ty.label}}</span><span style="display: block; margin-top: 2px; font-size: 13px; color: #6E6E73">{{ty.range}}</span></button>
+</template>
+</div>
+</section>
+<section aria-label="النتائج" style="margin-top: 24px; border: 1px solid #E8E8ED; border-radius: 28px; padding: clamp(20px, 3vw, 36px)">
+<h2 style="margin: 0; font-size: 24px; font-weight: 700">3. النتائج</h2>
+<template data-if="{{locked}}">
+<div style="position: relative; margin-top: 18px">
+<div aria-hidden="true" class="blur" style="display: flex; flex-direction: column; gap: 8px">
+<template data-as="r" data-for="{{results}}" hint-placeholder-count="2">
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 16px; background: #F5F5F7; border-radius: 14px"><span>{{r.name}}</span><span>0.0 TR · 00,000 BTU · MSY-XX00</span></div>
+</template>
+</div>
+<div style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center"><span style="display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF; border: 1px solid #E8E8ED; border-radius: 999px; padding: 8px 16px; font-size: 14px; font-weight: 600"><svg aria-hidden="true" fill="none" height="16" stroke="#1D1D1F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"><rect height="10" rx="2" width="14" x="5" y="11"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>النتائج جاهزة: أخبرنا أين نرسلها</span></div>
+</div>
+<div style="margin-top: 22px; display: flex; flex-direction: column; gap: 14px">
+<fieldset style="border: 0; padding: 0; margin: 0">
+<legend style="font-size: 15px; font-weight: 600; padding: 0">أرسل النتائج عبر</legend>
+<div style="margin-top: 10px; display: flex; flex-wrap: wrap; gap: 10px">
+<button aria-pressed="{{waPressed}}" onclick="{{viaWhatsapp}}" style="flex: 1 1 180px; padding: 12px 16px; border-radius: 14px; border: 2px solid {{waBorder}}; background: #FFFFFF; font-weight: 600; color: #1D1D1F" type="button">واتساب</button>
+<button aria-pressed="{{emPressed}}" onclick="{{viaEmail}}" style="flex: 1 1 180px; padding: 12px 16px; border-radius: 14px; border: 2px solid {{emBorder}}; background: #FFFFFF; font-weight: 600; color: #1D1D1F" type="button">البريد الإلكتروني</button>
+</div>
+</fieldset>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<label style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #6E6E73">الاسم<input autocomplete="name" onchange="{{setName}}" type="text" value="{{name}}"/></label>
+<template data-if="{{isWhatsapp}}">
+<label style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #6E6E73">رقم واتساب<input autocomplete="tel" dir="ltr" onchange="{{setPhone}}" placeholder="+974 5555 5555" type="tel" value="{{phone}}"/></label>
+</template>
+<template data-if="{{isEmail}}">
+<label style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #6E6E73">البريد الإلكتروني<input autocomplete="email" dir="ltr" onchange="{{setEmail}}" placeholder="you@example.com" type="email" value="{{email}}"/></label>
+</template>
+</div>
+<label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: #424245"><input checked="{{consent}}" onchange="{{toggleConsent}}" style="width: 20px; height: 20px; margin-top: 2px; flex: none; padding: 0" type="checkbox"/>أوافق على أن ترسل لي راحة كول هذه النتائج وتتواصل معي بخصوص طلبي. تُستخدم بياناتي لهذا الغرض فقط. <a href="/ar/privacy-policy/">سياسة الخصوصية</a></label>
+<template data-if="{{hasError}}"><p role="alert" style="margin: 0; font-size: 14px; color: #B3261E">{{error}}</p></template>
+<button onclick="{{submit}}" style="align-self: flex-start; background: #0072B1; color: #FFFFFF; border: 0; border-radius: 999px; padding: 14px 28px; font-size: 17px" type="button">أرسل النتائج</button>
+</div>
+</template>
+<template data-if="{{unlocked}}">
+<p role="status" style="margin: 14px 0 0; padding: 12px 16px; border-radius: 14px; background: #EAF7EE; color: #1E6B34; font-size: 15px">{{sentText}}</p><a href="{{waLink}}" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; margin-top: 12px; background: #25D366; color: #FFFFFF; padding: 12px 20px; border-radius: 999px; font-weight: 600; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"></path><path d="M9 9.5c.3 2.6 2.4 4.7 5 5l1-1.4-2-1-1 .9c-.8-.4-1.4-1-1.8-1.8l.9-1-1-2z"></path></svg>أرسل النتائج إلى مهندسنا عبر واتساب</a>
+<div style="margin-top: 18px; overflow-x: auto; border: 1px solid #E8E8ED; border-radius: 18px">
+<table style="width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px">
+<thead><tr style="background: #F5F5F7; text-align: right"><th scope="col" style="padding: 14px 16px">الغرفة</th><th scope="col" style="padding: 14px 16px">المساحة</th><th scope="col" style="padding: 14px 16px">التقدير</th><th scope="col" style="padding: 14px 16px">الحجم المقترح</th><th scope="col" style="padding: 14px 16px">موديل ميتسوبيشي إلكتريك</th></tr></thead>
+<tbody>
+<template data-as="r" data-for="{{results}}" hint-placeholder-count="2">
+<tr style="border-top: 1px solid #E8E8ED"><td style="padding: 14px 16px; font-weight: 600">{{r.name}}</td><td style="padding: 14px 16px">{{r.areaText}}</td><td style="padding: 14px 16px">{{r.trText}}</td><td style="padding: 14px 16px">{{r.sizeText}}</td><td style="padding: 14px 16px">{{r.model}}</td></tr>
+</template>
+<tr style="border-top: 2px solid #D2D2D7; background: #FAFAFC"><td style="padding: 14px 16px; font-weight: 700">الإجمالي</td><td style="padding: 14px 16px; font-weight: 600">{{totalArea}}</td><td style="padding: 14px 16px; font-weight: 600">{{totalTr}}</td><td style="padding: 14px 16px; font-weight: 600">{{totalBtu}}</td><td style="padding: 14px 16px"></td></tr>
+</tbody>
+</table>
+</div>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px">
+<a href="/ar/#quote" style="background: #0072B1; color: #FFFFFF; padding: 12px 22px; border-radius: 999px; text-decoration: none">احجز زيارة موقع مجانية لتحديد الحجم بدقة</a>
+<a href="/ar/brands/mitsubishi-electric/" style="padding: 12px 6px">شاهد موديلات ميتسوبيشي إلكتريك ‹</a>
+</div>
+</template>
+<div role="note" style="margin-top: 24px; display: flex; gap: 12px; padding: 16px 18px; border-radius: 16px; background: #EEF6FC; border: 1px solid #CFE3F2; font-size: 14px; color: #1F3A57">
+<svg aria-hidden="true" fill="none" height="22" stroke="#0072B1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none; margin-top: 1px" viewbox="0 0 24 24" width="22"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5.5M12 7.5v.5"></path></svg>
+<p style="margin: 0"><strong>هذا تقدير تقريبي فقط.</strong> يعتمد على مساحة الأرضية وحدها (طن تبريد واحد لكل 12 م² تقريباً). يعتمد حمل التبريد الفعلي أيضاً على ارتفاع السقف والتعرض للشمس والنوافذ والعزل وعدد الأشخاص والأجهزة. لا تشترِ أو تركّب أي معدات بناءً على هذا التقدير وحده. لمعرفة الطن المطلوب بدقة، تواصل مع مهندسنا على <a dir="ltr" href="tel:+97444445556" style="color: #0072B1; font-weight: 600">+974 4444 5556</a> أو احجز زيارة موقع مجانية.</p>
+</div>
+</section>
+<section style="max-width: 840px; margin: 0 auto; padding: 88px 0 0">
+<h2 style="margin: 0; font-size: clamp(28px, 3.2vw, 40px); font-weight: 700; letter-spacing: 0">أسئلة عن حجم المكيف</h2>
+<div style="margin-top: 22px; border-top: 1px solid #D2D2D7">
+<details open="" style="border-bottom: 1px solid #D2D2D7; padding: 20px 0"><summary style="display: flex; justify-content: space-between; gap: 24px; font-size: 20px; font-weight: 600">كم طن مكيف أحتاج لغرفة 4 × 4 م؟<span aria-hidden="true" class="plus" style="color: #0072B1; font-size: 26px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #424245">مساحة غرفة 4 × 4 م هي 16 م². على أساس طن واحد لكل 12 م² تقريباً، تحتاج حوالي 1.33 طن، فأقرب حجم قياسي هو وحدة 1.5 طن. الغرف المشمسة أو ذات الأسقف العالية أو النوافذ الكبيرة قد تحتاج أكثر، ويؤكد مهندسنا الحجم في زيارة موقع مجانية.</p></details>
+<details style="border-bottom: 1px solid #D2D2D7; padding: 20px 0"><summary style="display: flex; justify-content: space-between; gap: 24px; font-size: 20px; font-weight: 600">كيف أحوّل الطن إلى BTU؟<span aria-hidden="true" class="plus" style="color: #0072B1; font-size: 26px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #424245">طن التبريد الواحد (TR) يساوي 12,000 BTU في الساعة. مكيف 1.5 طن يساوي 18,000 BTU/h ومكيف 2 طن يساوي 24,000 BTU/h.</p></details>
+<details style="border-bottom: 1px solid #D2D2D7; padding: 20px 0"><summary style="display: flex; justify-content: space-between; gap: 24px; font-size: 20px; font-weight: 600">لماذا تحتاج النتيجة إلى تأكيد المهندس؟<span aria-hidden="true" class="plus" style="color: #0072B1; font-size: 26px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #424245">مساحة الأرضية مجرد نقطة بداية. حساب الحمل الحراري الذي يجريه المهندس يأخذ في الاعتبار اتجاه الشمس والزجاج والعزل وعدد الأشخاص والأجهزة، وهذه قد تغيّر الحجم المناسب بشكل ملحوظ في مناخ قطر.</p></details>
+</div>
+</section>
+</main>
+<footer style="margin-top: 112px; background: #F5F5F7; padding: 36px 22px 24px; font-size: 12.5px; color: #6E6E73">
+<div style="max-width: 1024px; margin: 0 auto">
+<p style="margin: 0 0 22px; padding-bottom: 18px; border-bottom: 1px solid #D2D2D7">راحة كول تاجر معتمد في قطر لماركات ميتسوبيشي إلكتريك وجنرال وتوشيبا وميديا وتي سي إل وإل جي. الأسعار عند الطلب، وكل تركيب يبدأ بزيارة موقع مجانية.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px"><div class="fcol" style="flex: 1 1 180px; min-width: 150px"><p style="margin: 0 0 6px; font-weight: 600; color: #1D1D1F">المكيفات</p><a href="/ar/ducted-split-ac-qatar/">مكيف دكت سبليت</a><a href="/ar/vrf-systems-qatar/">أنظمة VRF</a><a href="/ar/split-ac-qatar/">مكيف سبليت</a><a href="/ar/cassette-ac-qatar/">مكيف كاسيت</a><a href="/ar/ac-size-calculator/">حاسبة حجم المكيف</a><a href="/ar/guides/ducted-vs-split-vs-vrf-qatar/">دكت أم سبليت أم VRF</a><a href="/ar/guides/ac-size-guide-qatar/">دليل حجم المكيف</a></div><div class="fcol" style="flex: 1 1 180px; min-width: 150px"><p style="margin: 0 0 6px; font-weight: 600; color: #1D1D1F">الماركات</p><a href="/ar/brands/mitsubishi-electric/">ميتسوبيشي إلكتريك</a><a href="/ar/brands/general/">جنرال</a><a href="/ar/brands/toshiba/">توشيبا</a><a href="/ar/brands/midea/">ميديا</a><a href="/ar/brands/tcl/">تي سي إل</a><a href="/ar/brands/lg/">إل جي</a></div><div class="fcol" style="flex: 1 1 180px; min-width: 150px"><p style="margin: 0 0 6px; font-weight: 600; color: #1D1D1F">الخدمات</p><a href="/ar/services/ac-installation-qatar/">تركيب المكيفات</a><a href="/ar/services/ac-maintenance-amc-qatar/">الصيانة وعقود الصيانة</a><a href="/ar/services/ac-repair-qatar/">تصليح المكيفات</a><a href="/ar/contact/">احجز زيارة موقع</a></div><div class="fcol" style="flex: 1 1 180px; min-width: 150px"><p style="margin: 0 0 6px; font-weight: 600; color: #1D1D1F">راحة كول</p><a href="/ar/contact/">تواصل معنا ومن نحن</a><a href="/ar/">الرئيسية</a></div></div>
+<div style="margin-top: 26px; padding-top: 16px; border-top: 1px solid #D2D2D7; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px">
+<span>حقوق النشر © 2026 راحة كول. جميع الحقوق محفوظة. · <a href="/ar/privacy-policy/" style="color: #424245">سياسة الخصوصية</a></span>
+<span>قطر · <a href="/ac-size-calculator/" hreflang="en" lang="en" style="color: #424245; font-family: Inter, sans-serif">English</a></span>
+</div>
+</div>
+</footer>
+<div class="fabs" style="left: 20px; align-items: flex-start">
+<a aria-label="تواصل عبر واتساب" class="fab-wa" href="https://wa.me/97466797555?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%B1%D8%A7%D8%AD%D8%A9%20%D9%83%D9%88%D9%84%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AA%D9%83%D9%8A%D9%8A%D9%81." rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="28" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="28"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"></path><path d="M9 9.5c.3 2.6 2.4 4.7 5 5l1-1.4-2-1-1 .9c-.8-.4-1.4-1-1.8-1.8l.9-1-1-2z"></path></svg></a>
+</div>
+</div>
+</template>
+<script>
+// Tiny stand-in for the design canvas runtime: {{expr}}, sc-if, sc-for, onX handlers.
+var DC = (function () {
+  var comp, tpl, root, queued = false;
+  function ev(expr, scope) {
+    try { return Function('s', 'with(s){return (' + expr + ')}')(scope); } catch (e) { return ''; }
+  }
+  function interp(str, scope) {
+    return str.replace(/\{\{([\s\S]+?)\}\}/g, function (_, x) { var v = ev(x.trim(), scope); return v == null ? '' : v; });
+  }
+  function single(str) { var m = /^\s*\{\{([\s\S]+?)\}\}\s*$/.exec(str); return m ? m[1].trim() : null; }
+  function build(src, scope, into) {
+    src.childNodes.forEach(function (node) {
+      if (node.nodeType === 3) { into.appendChild(document.createTextNode(node.nodeValue.indexOf('{{') < 0 ? node.nodeValue : interp(node.nodeValue, scope))); return; }
+      if (node.nodeType !== 1) return;
+      var tag = node.tagName.toLowerCase();
+      if (tag === 'template' && node.hasAttribute('data-for')) {
+        var list = ev(single(node.getAttribute('data-for')), scope) || [];
+        var as = node.getAttribute('data-as');
+        list.forEach(function (item) { var sc = Object.create(scope); sc[as] = item; build(node.content, sc, into); });
+        return;
+      }
+      if (tag === 'template' && node.hasAttribute('data-if')) {
+        if (ev(single(node.getAttribute('data-if')), scope)) build(node.content, scope, into);
+        return;
+      }
+      var el = node.cloneNode(false), late = [];
+      Array.prototype.slice.call(node.attributes).forEach(function (a) {
+        if (a.value.indexOf('{{') < 0) return;
+        var name = a.name.toLowerCase(), x = single(a.value);
+        if (name.indexOf('on') === 0 && x) {
+          el.removeAttribute(a.name);
+          var fn = ev(x, scope), type = name.slice(2);
+          if (type === 'change' && (tag === 'input' || tag === 'textarea')) type = node.getAttribute('type') === 'checkbox' ? 'change' : 'input';
+          if (typeof fn === 'function') el.addEventListener(type, fn);
+        } else if ((name === 'checked' || name === 'value') && x) {
+          el.removeAttribute(a.name);
+          late.push([name, ev(x, scope)]);
+        } else {
+          el.setAttribute(a.name, interp(a.value, scope));
+        }
+      });
+      build(node.content || node, scope, el);
+      late.forEach(function (p) { if (p[0] === 'checked') el.checked = !!p[1]; else el.value = p[1] == null ? '' : p[1]; });
+      into.appendChild(el);
+    });
+  }
+  function render() {
+    queued = false;
+    var act = document.activeElement, idx = -1, sel = null;
+    var ctrls = root.querySelectorAll('input,select,textarea,button');
+    for (var i = 0; i < ctrls.length; i++) if (ctrls[i] === act) idx = i;
+    if (idx >= 0) { try { sel = [act.selectionStart, act.selectionEnd]; } catch (e) {} }
+    var frag = document.createDocumentFragment();
+    build(tpl.content, comp.renderVals(), frag);
+    root.replaceChildren(frag);
+    if (idx >= 0) {
+      var n = root.querySelectorAll('input,select,textarea,button')[idx];
+      if (n) { n.focus({ preventScroll: true }); if (sel && sel[0] != null) { try { n.setSelectionRange(sel[0], sel[1]); } catch (e) {} } }
+    }
+  }
+  window.DCLogic = function (props) { this.props = props || {}; this.state = {}; };
+  window.DCLogic.prototype.setState = function (p) {
+    Object.assign(this.state, typeof p === 'function' ? p(this.state) : p);
+    if (!queued) { queued = true; Promise.resolve().then(render); }
+  };
+  return {
+    mount: function (C) {
+      tpl = document.getElementById('dc-tpl'); root = document.getElementById('dc-root');
+      comp = new C({}); render();
+    }
+  };
+})();
+
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.nextId = 3;
+    this.state = {
+      rooms: [{ id: 1, name: 'غرفة نوم', l: '4', w: '4' }, { id: 2, name: 'صالة', l: '6', w: '5' }],
+      type: 'wall', via: 'whatsapp', name: '', phone: '', email: '', consent: false, error: '', unlocked: false
+    };
+  }
+  updRoom(id, key, value) {
+    this.setState({ rooms: this.state.rooms.map((r) => (r.id === id ? Object.assign({}, r, { [key]: value }) : r)), unlocked: false });
+  }
+  pick(type, tr) {
+    const SIZES = {
+      wall: [[1.1, 'MSY-GT13VF'], [1.5, 'MSY-GT18VF'], [2, 'MSY-GT24VF'], [2.5, 'MSY-GT30VF'], [3, 'MS-GS36VF']],
+      ducted: [[1.5, 'PEY-ZM18JAG'], [2, 'PEY-ZM24JAG'], [2.5, 'PEY-ZM30JAG'], [3, 'PEY-ZM36JAG'], [3.75, 'PEY-ZM45JAG'], [5, 'PEY-ZM60GAG'], [5.6, 'PEV-P200YM'], [7, 'PEV-P250YM'], [11.2, 'PEV-P400YM'], [14, 'PEV-P500YM']],
+      cassette: [[1.5, 'PLY-ZM18EA'], [2, 'PLY-ZM24EA'], [2.5, 'PLY-ZM30EA'], [3, 'PLY-ZM36EA'], [3.75, 'PLY-ZM45EA']],
+      floor: [[2.5, 'PSY-ZM30KA'], [3, 'PSY-ZM36KA'], [3.75, 'PSY-ZM45KA'], [5.6, 'PFV-P200YMA'], [7, 'PFV-P250YMA'], [11.2, 'PFV-P400YMA'], [14, 'PFV-P500YMA']]
+    };
+    const list = SIZES[type];
+    if (tr <= 0) return { size: 0, model: '—' };
+    const hit = list.find((s) => s[0] >= tr - 0.001);
+    if (hit) return { size: hit[0], model: hit[1] };
+    const top = list[list.length - 1];
+    const n = Math.ceil(tr / top[0]);
+    return { size: n * top[0], model: n + ' × ' + top[1] + ' (أو اسأل عن نظام VRF)' };
+  }
+  renderVals() {
+    const s = this.state;
+    const num = (v) => { const n = parseFloat(String(v).replace(',', '.')); return isFinite(n) && n > 0 ? n : 0; };
+    const fmt = (n, d) => n.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+    const TYPES = [['wall', 'سبليت جداري', '1 إلى 3 طن'], ['ducted', 'دكت مخفي', '1.5 إلى 14 طن'], ['cassette', 'كاسيت سقفي', '1.5 إلى 3.75 طن'], ['floor', 'أرضي', '2.5 إلى 14 طن']];
+    const rooms = s.rooms.map((r) => {
+      const area = num(r.l) * num(r.w);
+      return Object.assign({}, r, {
+        area: area,
+        areaText: area ? fmt(area, 1) + ' m²' : '—',
+        setName: (e) => this.updRoom(r.id, 'name', e.target.value),
+        setL: (e) => this.updRoom(r.id, 'l', e.target.value),
+        setW: (e) => this.updRoom(r.id, 'w', e.target.value),
+        remove: () => { if (s.rooms.length > 1) this.setState({ rooms: s.rooms.filter((x) => x.id !== r.id), unlocked: false }); }
+      });
+    });
+    let tArea = 0, tTr = 0, tSize = 0;
+    const results = rooms.map((r) => {
+      const tr = r.area / 12;
+      const p = this.pick(s.type, tr);
+      tArea += r.area; tTr += tr; tSize += p.size;
+      return { name: r.name, areaText: r.areaText, trText: r.area ? fmt(tr, 2) + ' TR · ' + fmt(Math.round(tr * 12000), 0) + ' BTU/h' : '—', sizeText: p.size ? fmt(p.size, p.size % 1 ? 1 : 0) + ' TR' : '—', model: p.model };
+    });
+    const valid = rooms.filter((r) => r.area > 0).length;
+    const phoneDigits = s.phone.replace(/\D/g, '');
+    const submit = () => {
+      if (!valid) return this.setState({ error: 'أدخل طول وعرض غرفة واحدة على الأقل.' });
+      if (s.via === 'whatsapp' && !(phoneDigits.length === 8 || (phoneDigits.length === 11 && phoneDigits.indexOf('974') === 0))) return this.setState({ error: 'أدخل رقم جوال قطري، مثل ‎+974 5555 5555.' });
+      if (s.via === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s.email.trim())) return this.setState({ error: 'أدخل بريداً إلكترونياً صحيحاً.' });
+      if (!s.consent) return this.setState({ error: 'يرجى وضع علامة في المربع للموافقة على إرسال النتائج إليك.' });
+      this.setState({ error: '', unlocked: true });
+    };
+    return {
+      rooms: rooms,
+      results: results,
+      summary: (rooms.length === 1 ? 'غرفة واحدة' : rooms.length === 2 ? 'غرفتان' : rooms.length <= 10 ? rooms.length + ' غرف' : rooms.length + ' غرفة') + ' · الإجمالي ' + fmt(tArea, 1) + ' م²',
+      addRoom: () => { const id = this.nextId++; this.setState({ rooms: s.rooms.concat([{ id: id, name: 'غرفة نوم', l: '', w: '' }]), unlocked: false }); },
+      types: TYPES.map((t) => ({ label: t[1], range: t[2], pressed: s.type === t[0] ? 'true' : 'false', border: s.type === t[0] ? '#0072B1' : '#E8E8ED', pick: () => this.setState({ type: t[0] }) })),
+      locked: !s.unlocked,
+      unlocked: s.unlocked,
+      isWhatsapp: s.via === 'whatsapp',
+      isEmail: s.via === 'email',
+      waPressed: s.via === 'whatsapp' ? 'true' : 'false',
+      emPressed: s.via === 'email' ? 'true' : 'false',
+      waBorder: s.via === 'whatsapp' ? '#0072B1' : '#E8E8ED',
+      emBorder: s.via === 'email' ? '#0072B1' : '#E8E8ED',
+      viaWhatsapp: () => this.setState({ via: 'whatsapp', error: '' }),
+      viaEmail: () => this.setState({ via: 'email', error: '' }),
+      name: s.name, phone: s.phone, email: s.email, consent: s.consent,
+      setName: (e) => this.setState({ name: e.target.value }),
+      setPhone: (e) => this.setState({ phone: e.target.value }),
+      setEmail: (e) => this.setState({ email: e.target.value }),
+      toggleConsent: (e) => this.setState({ consent: e.target.checked }),
+      hasError: !!s.error,
+      error: s.error,
+      submit: submit,
+      sentText: 'نتائجك أدناه. أرسلها إلى مهندسنا عبر واتساب للحصول على عرض سعر.',
+      waLink: 'https://wa.me/97466797555?text=' + encodeURIComponent('مرحباً راحة كول، هذه نتائج حاسبة حجم المكيف:\n' + results.map((r) => r.name + ': ' + r.areaText + ' ← ' + r.sizeText + ' (' + r.model + ')').join('\n') + '\nالإجمالي: ' + fmt(tSize, tSize % 1 ? 1 : 0) + ' طن' + (s.name ? '\nالاسم: ' + s.name : '') + (s.phone ? '\nواتساب: ' + s.phone : '') + (s.email ? '\nالبريد: ' + s.email : '')),
+      totalArea: fmt(tArea, 1) + ' م²',
+      totalTr: fmt(tTr, 2) + ' طن',
+      totalBtu: fmt(tSize, tSize % 1 ? 1 : 0) + ' طن (مجموع الوحدات)'
+    };
+  }
+}
+
+DC.mount(Component);
+</script>
+</body>
+</html>
